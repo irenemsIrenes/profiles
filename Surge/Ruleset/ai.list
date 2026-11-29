@@ -1,5 +1,6 @@
 DOMAIN-SUFFIX,api.nvidia.com
 DOMAIN-SUFFIX,sider.ai
+DOMAIN-SUFFIX,z.ai
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,azure.com
 # 核心域名（DOMAIN-SUFFIX 已覆盖所有 *.anthropic.com 子域名）
