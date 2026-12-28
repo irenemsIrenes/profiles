@@ -17,3 +17,8 @@ DOMAIN-SUFFIX,ss.epdg.epc.geo.mnc260.mcc310.pub.3gppnetwork.org
 DOMAIN-SUFFIX,t-mobile.com
 DOMAIN-SUFFIX,ultra.me
 DOMAIN-SUFFIX,t-mobile.idemia.io
+DOMAIN-SUFFIX,ultramobile.com
+DOMAIN-SUFFIX,3gppnetwork.org
+IP-CIDR,208.54.0.0/16,no-resolve
+IP-CIDR,66.94.0.0/19,no-resolve
+
